@@ -4,7 +4,7 @@ API + painel que recebem os dados de um deal e devolvem **score, explicação e 
 Desafio: `build-003-lead-scorer`. Dados: Kaggle `agungpambudi/crm-sales-predictive-analytics` (CC0, provavelmente sintéticos).
 
 Este documento tem quatro partes: [1. Setup](#1-setup), [2. O que cada tela quer dizer](#2-o-que-cada-tela-quer-dizer), [3. Lógica do score](#3-lógica-do-score) e [4. Limitações](#4-limitações-e-o-que-falta-para-escalar).
-Para o raciocínio por trás das decisões, veja `../docs/dossie.md`; para cada métrica e sua fórmula, `../docs/definicoes-de-metricas.md`; para os erros cometidos e as correções, `../process-log/erros-e-licoes.md`.
+Para o raciocínio e a condução do trabalho, veja `../process-log/process-log.md`; para cada métrica e sua fórmula, `../docs/definicoes-de-metricas.md`; para os erros cometidos e as correções, `../process-log/erros-e-licoes.md`.
 
 ---
 
@@ -58,8 +58,9 @@ O servidor roda sem recarga automática: pare (`Ctrl+C`), suba de novo e aperte 
 
 ### Outras formas de usar
 - **Linha de comando** (ranking de segunda-feira): `python -m leadscorer.cli --as-of 2017-12-31 --agent "Darcel Schlecht" --top 15`
+- **Deploy (ex.: Railway, Render, Fly.io)**: o `Dockerfile` desta pasta instala as dependências e sobe o `uvicorn` em `0.0.0.0`, na porta da variável `PORT` (padrão 8000); o `railway.json` aponta para ele e usa `/health` como verificação. No serviço, aponte o *Root Directory* para a pasta que contém este `solution/` (`submissions/pedro-savio/solution`). Local: `docker build -t leadscorer .` e `docker run -p 8000:8000 leadscorer`.
 - **Outra pasta de dados**: variável de ambiente `LEADSCORER_DATA` apontando para uma pasta com os mesmos 5 CSVs.
-- **Reproduzir as análises**: `pip install scipy` e `python -I analysis/<script>.py data` (cada script grava seus números em `../docs/`).
+- **Reproduzir as análises**: `pip install scipy` e `python -I analysis/<script>.py data` (cada script imprime seus números no terminal; as saídas que usamos nos documentos estão salvas em `../docs/saidas/`).
 
 ### API
 | Rota | Função |
