@@ -137,9 +137,9 @@ Lista completa, com o que falta para escalar: [`solution/README.md`](./solution/
 - [x] Screenshots do painel (`process-log/screenshots/`)
 - [x] Código testado (48 testes) e análises reproduzíveis (`solution/analysis/`, `docs/saidas/`)
 - [x] Screenshots das conversas com IA (`process-log/screenshots/chat-01` a `chat-08`)
-- [ ] Chat export
-- [ ] Git history (commits na branch da submissão)
+- [ ] Chat export: não aplicável, o app não permite exportar a conversa; a evidência da conversa são os prints acima
+- [x] Git history (commits na branch `submission/pedro-savio`)
 
 ---
 
-_Submissão enviada em: [preencher ao abrir o PR]_
+_Submissão enviada em: 01/12/2026_

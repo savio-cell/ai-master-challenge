@@ -82,8 +82,8 @@ Dois padrões: os erros mais caros foram **afirmar sem medir** e **entregar um n
 - [x] **Definições versionadas:** `../docs/definicoes-de-metricas.md`
 - [x] **Screenshots do painel** em `screenshots/` (visão geral, popup de risco, registro do deal, pipeline, deals, equipe, análises, pontuar deal e perfil de vendedor)
 - [x] **Screenshots da conversa** em `screenshots/chat-01` a `chat-08` (ver tabela abaixo)
-- [ ] **Chat export** da conversa (a adicionar em `chat-exports/`)
-- [ ] **Git history**, a partir do primeiro commit no fork
+- [ ] **Chat export:** não aplicável, o app não permite exportar a conversa; a evidência da conversa são os prints acima
+- [x] **Git history:** commits na branch `submission/pedro-savio` do fork
 
 ### Prints da conversa
 
