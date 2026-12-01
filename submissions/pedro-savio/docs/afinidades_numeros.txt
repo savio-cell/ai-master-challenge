@@ -1,0 +1,50 @@
+Deals com conta: 7375 de 8800  | sem conta (excluidos abaixo): 1425
+
+== 1. FATURAMENTO DA CONTA -> PRODUTO (so deals com conta; mix de produto e preco)
+  rev_q: p=0.0000 | Cramer V=0.065  (V<0.1 = efeito desprezivel)
+  emp_q: p=0.0000 | Cramer V=0.070  (V<0.1 = efeito desprezivel)
+             n  pct_produto_alto  preco_medio
+rev_q                                        
+Q1 menor  1918              40.8       2169.0
+Q2        1859              44.5       2340.0
+Q3        1765              45.4       2438.0
+Q4 maior  1833              47.6       2614.0
+  mix % por quartil de receita:
+product   GTK 500  GTX Basic  GTX Plus Basic  GTX Plus Pro  GTX Pro  MG Advanced  MG Special
+rev_q                                                                                       
+Q1 menor      0.2       19.4            15.3          10.5     15.9         14.2        24.5
+Q2            0.2       21.5            15.4          11.2     17.3         15.8        18.6
+Q3            0.5       21.2            16.6          11.5     17.1         16.3        16.8
+Q4 maior      0.9       22.7            16.1          10.9     18.0         17.8        13.5
+  % produto alto por quartil, H1 vs H2 (estavel?):
+half         H1     H2
+rev_q                 
+Q1 menor  0.418  0.397
+Q2        0.423  0.467
+Q3        0.456  0.451
+Q4 maior  0.458  0.496
+
+== 2. HISTORICO DA CONTA -> PRODUTO (a conta tem 'produto preferido'?)
+  conta x produto: p=0.0000 | Cramer V=0.129
+  acerto do produto mais comprado pela conta em H1 prevendo H2: 20.6% | baseline (produto mais comum global 'GTX Basic'): 19.9%
+
+== 3. VENDEDOR x PRODUTO: afinidade de VOLUME (mix) e de RESULTADO (win rate)
+  mix de produto por vendedor: p=0.0000 | Cramer V=0.275
+  estabilidade do mix vendedor x produto (H1->H2): r=+0.93 | acaso p95=+0.84
+  estabilidade do WIN RATE vendedor x produto (celulas n>=15 nas 2 metades, 75 celulas): r=+0.05 (p=0.678)
+     acaso p95=+0.22
+
+  Quem mais vende produto ALTO (>=3393) em % do volume (n>=100 deals, top/bottom 5):
+                      n  pct_alto
+sales_agent                      
+Violet Mclelland    261      22.6
+Versie Hillebrand   307      25.1
+Jonathan Berthelot  297      26.3
+Niesha Huffines     205      26.8
+Anna Snelling       393      28.2
+Hayden Neloms       202      57.4
+Reed Clapper        237      58.6
+Rosie Papadopoulos  160      61.3
+Wilburn Farren      110      64.5
+Darcel Schlecht     636      67.5
+  vendedor x (alto/baixo): p=0.0000 | Cramer V=0.259

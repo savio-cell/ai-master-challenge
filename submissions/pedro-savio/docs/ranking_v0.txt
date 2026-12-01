@@ -1,0 +1,27 @@
+Em risco a partir de 90 dias | provavelmente morto a partir de 117 dias
+tier  status             
+A     em_risco                  6
+      prospecting             213
+      saudavel                 33
+B     em_risco                 40
+      prospecting             167
+      saudavel                 33
+C     em_risco                 40
+      fora_do_historico      1291
+      prospecting             120
+      provavelmente_morto     102
+      saudavel                 44 
+
+opportunity_id     sales_agent      product  deal_stage  age_days  p_win  expected_value  score tier      status
+      1LY8CAXD Rosalina Dieter      GTK 500    Engaging      95.0 0.2990         8002.48   99.6    A    em_risco
+      9PDR4X2R   Anna Snelling GTX Plus Pro Prospecting       NaN 0.5302         2906.49   99.5    A prospecting
+      9P9ISECL   Anna Snelling GTX Plus Pro Prospecting       NaN 0.5302         2906.49   99.5    A prospecting
+      0D8Y5JA0   Anna Snelling GTX Plus Pro Prospecting       NaN 0.5302         2906.49   99.5    A prospecting
+      GNN53C6D   Anna Snelling GTX Plus Pro Prospecting       NaN 0.5302         2906.49   99.5    A prospecting
+      6KHIXTAD   Anna Snelling GTX Plus Pro Prospecting       NaN 0.5302         2906.49   99.5    A prospecting
+      2SZX9B7J  Cecily Lampkin GTX Plus Pro Prospecting       NaN 0.5302         2906.49   99.5    A prospecting
+      0ZG6U7MQ  Cecily Lampkin GTX Plus Pro Prospecting       NaN 0.5302         2906.49   99.5    A prospecting
+      KQPNPH8A  Cecily Lampkin GTX Plus Pro Prospecting       NaN 0.5302         2906.49   99.5    A prospecting
+      SGI0VM1F  Cecily Lampkin GTX Plus Pro Prospecting       NaN 0.5302         2906.49   99.5    A prospecting
+      XETF5BVH Darcel Schlecht GTX Plus Pro Prospecting       NaN 0.5302         2906.49   99.5    A prospecting
+      FU2PQZR4 Darcel Schlecht GTX Plus Pro Prospecting       NaN 0.5302         2906.49   99.5    A prospecting

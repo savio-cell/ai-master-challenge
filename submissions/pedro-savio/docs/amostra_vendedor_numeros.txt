@@ -1,0 +1,6 @@
+Vendedores: 30 | deals por vendedor na coorte: min 42, mediana 102, max 216
+Taxa de ganho ponta a ponta por vendedor: min 41.9%, max 70.3% | empresa 53.0%
+Meia-largura do IC95% por vendedor: 6.3 a 14.5 pp (mediana 9.4)
+Vendedores cujo IC95% exclui a média da empresa: 7 de 30 (esperado só pelo acaso: ~1.5)
+Ganhos por vendedor: min 20, mediana 53, max 139 (o tempo até ganhar usa só estes)
+Correlação da taxa de ganho entre duas metades aleatórias do mesmo vendedor: r = 0.60 (r alto = diferença real e estável)

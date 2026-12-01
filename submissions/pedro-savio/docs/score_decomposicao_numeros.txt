@@ -1,0 +1,10 @@
+Deals vivos (saudável + em risco): 196 | tiers: {'C': 84, 'B': 73, 'A': 39}
+Spearman score x preço de tabela: 0.93 | x chance de ganhar: 0.25 | x idade: -0.25
+Variação do log(valor esperado) explicada pelo preço: 89% | pela chance (idade): 11%
+Preço de tabela: US$ 55.0 a US$ 26768.0 (razão 487x) | chance entre vivos: 7% a 52% (razão 7.4x)
+Score médio por produto (vivos): {'GTK 500': 100.0, 'GTX Basic': 27.0, 'GTX Plus Basic': 42.0, 'GTX Plus Pro': 78.0, 'GTX Pro': 71.0, 'MG Advanced': 59.0, 'MG Special': 7.0}
+Tier A por produto: {'GTK 500': 1, 'GTX Plus Pro': 18, 'GTX Pro': 19, 'MG Advanced': 1} | Tier A com deal em risco: 6
+Deal novo MG Special: chance 53%, valor esperado US$ 29, score 20
+Deal novo GTX Basic: chance 53%, valor esperado US$ 292, score 44
+Deal novo GTX Pro: chance 53%, valor esperado US$ 2556, score 92
+Deal novo GTX Plus Pro: chance 53%, valor esperado US$ 2906, score 100

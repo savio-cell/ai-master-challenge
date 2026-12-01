@@ -1,0 +1,40 @@
+1) TODOS os valores citados ate agora, com a POPULACAO de cada um
+                                 populacao    n  media  mediana  ate_20d_%
+                 Won+Lost, dataset inteiro 6711   48.0     45.0       46.1
+Won, dataset inteiro (truncado a esquerda) 4238   51.8     57.0       41.6
+                    Won, coorte Abr-Jun/17 1246   48.9     49.0       44.8
+          Won, coorte Mar-Jun/17 (oficial) 1686   50.6     57.0       42.2
+                   Lost, coorte Mar-Jun/17  991   40.9     15.0       53.3
+
+2) FORMA da distribuicao do ciclo de Won (coorte oficial): acumulado em cada dia
+   ate   7d:  18.1%
+   ate  14d:  37.7%
+   ate  20d:  42.2%
+   ate  30d:  43.0%
+   ate  40d:  44.1%
+   ate  50d:  47.3%
+   ate  57d:  50.3%
+   ate  60d:  51.8%
+   ate  70d:  59.8%
+   ate  90d:  78.7%
+   ate 120d:  98.6%
+   ate 138d: 100.0%
+   -> entre 20 e 60 dias entra so ~10% dos Won: a mediana cai nessa zona rala.
+   densidade (% dos Won por dia): 1-20d=2.11 | 21-60d=0.24 | 61-138d=0.62
+   sensibilidade: cada 1 ponto % que sai do grupo rapido para o lento move a mediana ~4.2 dias
+
+3) INCERTEZA (bootstrap 2000x, coorte oficial): media vs mediana
+   media   50.6  IC95% [48.7, 52.5]  (largura 3.8 d)
+   mediana 57.0  IC95% [51.0, 61.0]  (largura 10.0 d)
+
+4) DOIS GRUPOS: tempo em cada um (Won, coorte oficial)
+   rapido (<=20d): 42.2% dos Won | media 8.3d
+   lento  (>20d):  57.8% dos Won | media 81.4d | mediana 83d | p10-p90 52-109d
+   media geral = 0.422*8.3 + 0.578*81.4 = 50.6
+
+5) O grupo rapido e PREVISIVEL por atributo? (todos fechados, coorte oficial)
+   rapido ~ product      p=0.154  (% rapido min 31 / max 51)
+   rapido ~ sales_agent  p=0.124  (% rapido min 38 / max 60)
+   rapido ~ account      p=0.136  (% rapido min 21 / max 78)
+   rapido entre Won vs Lost: {0: 0.533, 1: 0.422} (0=Lost, 1=Won)
+   win rate dentro do grupo rapido: 57.4% | lento: 67.8%

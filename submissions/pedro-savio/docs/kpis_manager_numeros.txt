@@ -1,0 +1,25 @@
+== Receita por região (Won, mar–dez/2017) | total US$ 10,005,534
+  West: US$ 3,568,647 (35.7%) | 1438 ganhos | 12 vendedores | US$ 297,387/vendedor | ticket US$ 2,482
+  Central: US$ 3,346,293 (33.4%) | 1629 ganhos | 11 vendedores | US$ 304,208/vendedor | ticket US$ 2,054
+  East: US$ 3,090,594 (30.9%) | 1171 ganhos | 12 vendedores | US$ 257,550/vendedor | ticket US$ 2,639
+
+== Vendedores sem nenhum deal na coorte oficial (conversão e tempo não calculáveis): [('Carl Lin', 'West', 'US$ 0 de receita'), ('Carol Thompson', 'West', 'US$ 0 de receita'), ('Elizabeth Anderson', 'East', 'US$ 0 de receita'), ('Mei-Mei Johns', 'Central', 'US$ 0 de receita'), ('Natalya Ivanova', 'East', 'US$ 0 de receita')]
+
+== Vendedores com coorte: conversão ponta a ponta na coorte oficial | tempo médio | receita
+  Conversão: min 41.9% max 70.3% | IC95% exclui a empresa em 7 de 30
+  Tempo médio: min 42.9 max 66.9 | IC95% exclui a empresa em 2 de 30
+  Receita: maior Darcel Schlecht US$ 1,153,214 | menor Natalya Ivanova US$ 0
+  Produto líder em valor por vendedor: {'GTX Plus Pro': 7, 'GTX Pro': 14, 'MG Advanced': 7, 'GTK 500': 2}
+  Produto líder em volume por vendedor: {'MG Special': 5, 'GTX Plus Basic': 4, 'GTX Pro': 6, 'MG Advanced': 4, 'GTX Basic': 10, 'GTX Plus Pro': 1}
+
+== Setor por receita: [('retail', '18.7%', 17), ('technology', '15.2%', 12), ('medical', '13.6%', 12), ('software', '10.8%', 7)]
+== Setor que mais compra cada produto (top 1, % do produto, lift vs geral):
+  GTX Basic (915 ganhos): retail 20.3% (geral 18.9%, lift 1.08)
+  MG Special (793 ganhos): retail 17.0% (geral 18.9%, lift 0.9)
+  GTX Pro (729 ganhos): retail 18.8% (geral 18.9%, lift 1.0)
+  MG Advanced (654 ganhos): retail 18.5% (geral 18.9%, lift 0.98)
+  GTX Plus Basic (653 ganhos): retail 19.3% (geral 18.9%, lift 1.02)
+  GTX Plus Pro (479 ganhos): retail 19.2% (geral 18.9%, lift 1.02)
+  GTK 500 (15 ganhos): entertainment 26.7% (geral 6.1%, lift 4.35)
+
+== Localização por receita: [('United States', '84.2%', 71), ('Korea', '1.9%', 1), ('Jordan', '1.6%', 1), ('Panama', '1.5%', 1)]

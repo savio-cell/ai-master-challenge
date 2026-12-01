@@ -1,0 +1,63 @@
+== BASE: deals por stage: {'Won': 4238, 'Lost': 2473, 'Engaging': 1589, 'Prospecting': 500}
+
+== 1. TEMPO DE FECHAMENTO (close_date - engage_date, em dias)
+  Todos fechados: media 48.0 | mediana 45
+  Won:  media 51.8 | mediana 57   Lost: media 41.5 | mediana 14
+  Won na coorte COMPLETA Abr-Jun/17 (sem vies de selecao): n=1246 media 48.9 | mediana 49 | p25 8 p75 86
+  Won ate 20d: 42% | 21-60d: 10% | 61-138d: 48%
+  Won por produto (coorte completa) media/mediana:
+                size  mean  median
+product                           
+GTK 500            8  63.9    76.5
+GTX Basic        264  49.9    50.5
+GTX Plus Basic   205  52.3    60.0
+GTX Plus Pro     124  48.5    53.5
+GTX Pro          227  45.8    32.0
+MG Advanced      180  48.7    47.5
+MG Special       238  47.4    38.5
+
+== 2. TAXAS DE GANHO
+  Won/(Won+Lost), todos fechados: 63.2%
+  Coorte Abr-Jun/17: engajados=2388 Won=1246 (52.2%) Lost=776 (32.5%) NUNCA FECHARAM=366 (15.3%)
+
+== 3. 'AINDA FECHAM' — definicao operacional, exemplos
+  Idade  30d: abertos(em Engaging) naquele dia=1364 = 998 que fecham depois (Won 675 + Lost 323) + 366 que nunca fecham | P(fechar)=73.2% P(ganhar)=49.5% P(perder)=23.7% P(nunca fechar)=26.8%
+  Idade  60d: abertos(em Engaging) naquele dia=1201 = 835 que fecham depois (Won 565 + Lost 270) + 366 que nunca fecham | P(fechar)=69.5% P(ganhar)=47.0% P(perder)=22.5% P(nunca fechar)=30.5%
+  Idade  90d: abertos(em Engaging) naquele dia=744 = 378 que fecham depois (Won 265 + Lost 113) + 366 que nunca fecham | P(fechar)=50.8% P(ganhar)=35.6% P(perder)=15.2% P(nunca fechar)=49.2%
+  Idade 120d: abertos(em Engaging) naquele dia=401 = 35 que fecham depois (Won 23 + Lost 12) + 366 que nunca fecham | P(fechar)=8.7% P(ganhar)=5.7% P(perder)=3.0% P(nunca fechar)=91.3%
+
+== 3b. A curva muda com o PRECO do produto? (coorte Abr-Jun)
+  baixo (<3393) n=1303 travados=14% | 30d: fecha 76% ganha 52% | 60d: fecha 72% ganha 49% | 90d: fecha 55% ganha 38% | 105d: fecha 32% ganha 21% | 120d: fecha 12% ganha 7%
+  alto (>=3393) n=1085 travados=17% | 30d: fecha 70% ganha 47% | 60d: fecha 66% ganha 45% | 90d: fecha 46% ganha 32% | 105d: fecha 25% ganha 19% | 120d: fecha 5% ganha 4%
+
+== 4. PRODUTO
+                won    receita   ticket  pct_receita
+product                                             
+GTX Pro         729  3510578.0   4816.0         35.0
+GTX Plus Pro    479  2629651.0   5490.0         26.0
+MG Advanced     654  2216387.0   3389.0         22.0
+GTX Plus Basic  653   705275.0   1080.0          7.0
+GTX Basic       915   499263.0    546.0          5.0
+GTK 500          15   400612.0  26707.0          4.0
+MG Special      793    43768.0     55.0          0.0
+
+== 5. PIPELINE ABERTO (ref 31/12/2017)
+  0-60     deals=  57 valor_tabela=$   112,895
+  61-90    deals=  53 valor_tabela=$   114,756
+  91-120   deals= 103 valor_tabela=$   281,416
+  121-138  deals=  85 valor_tabela=$   184,498
+  >138     deals=1291 valor_tabela=$ 3,198,664
+  Prospecting: 500 deals, valor_tabela=$1,073,986
+
+== 6. VENDEDOR: abertos vivos (<=120d) + prospecting por vendedor (carga) e win rate bruto vs n
+                    vivos  prospecting  total
+sales_agent                                  
+Darcel Schlecht         0          111    111
+Anna Snelling           0           55     55
+Marty Freudenburg       0           54     54
+Versie Hillebrand       0           54     54
+Gladys Colclough        0           49     49
+Jonathan Berthelot      0           48     48
+Lajuana Vencill         0           40     40
+Niesha Huffines         0           34     34
+  ... mediana de deals vivos+prospecting por vendedor: 16 | agentes cadastrados sem nada: 8

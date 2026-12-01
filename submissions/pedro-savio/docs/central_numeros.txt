@@ -1,0 +1,24 @@
+Deals em Engaging por região e mês de entrada:
+regional_office  Central  East  West
+mes                                 
+2016-11                0     3    10
+2016-12                0    15    25
+2017-01                0    24    41
+2017-02                0    27    68
+2017-03                0    57    80
+2017-04                0    41    80
+2017-05                0    48    86
+2017-06                0    42    69
+2017-07              287    49    66
+2017-08              121    50    83
+2017-09                0    32    70
+2017-10                0    20    38
+2017-11                0    18    21
+2017-12                0     7    11
+
+Central: Engaging = 408 | primeira entrada: 2017-07-19 | meses com Engaging: ['2017-07', '2017-08']
+Central em 2017-07: 595 deals, 287 abertos (48%)
+Central em 2017-08: 314 deals, 121 abertos (39%)
+Demais regiões: 1181 abertos de 5288 (22%), em todos os meses
+
+Vendedores da Central com 0 abertos além de jul–ago: todos têm abertos só nesse período: True

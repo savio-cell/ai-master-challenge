@@ -1,0 +1,5 @@
+Won por produto: {'GTK 500': 9, 'GTX Basic': 366, 'GTX Plus Basic': 261, 'GTX Plus Pro': 171, 'GTX Pro': 296, 'MG Advanced': 258, 'MG Special': 325}
+Kruskal-Wallis (produtos com >=30 ganhos): p = 0.827
+Qui-quadrado rápido/lento: p = 0.563
+Médias por produto: {'GTX Basic': 51.5, 'GTX Plus Basic': 53.1, 'GTX Plus Pro': 50.1, 'GTX Pro': 49.1, 'MG Advanced': 48.7, 'MG Special': 50.4}
+Estabilidade entre metades (mar–abr vs mai–jun): r = -0.02

@@ -1,0 +1,22 @@
+Em risco a partir de 90 dias | provavelmente morto a partir de 117 dias
+tier  status             
+A     em_risco                  6
+      saudavel                 33
+B     em_risco                 40
+      saudavel                 33
+C     em_risco                 40
+      fora_do_historico      1291
+      provavelmente_morto     102
+      saudavel                 44 
+
+opportunity_id     sales_agent      product deal_stage  age_days  p_win  expected_value  score tier   status
+      1LY8CAXD Rosalina Dieter      GTK 500   Engaging      95.0 0.2990         8002.48   99.6    A em_risco
+      RDHTQLNI    Cassey Cress GTX Plus Pro   Engaging      10.0 0.5150         2823.25   97.9    A saudavel
+      FZWU2I30       Zane Levy GTX Plus Pro   Engaging      21.0 0.5015         2749.49   96.6    A saudavel
+      GQDS81G1   Corliss Cosme GTX Plus Pro   Engaging      31.0 0.4992         2736.72   95.5    A saudavel
+      I5VHXAWW       Boris Faz GTX Plus Pro   Engaging      55.0 0.4855         2661.62   93.0    A saudavel
+      NNNEMOZ5  James Ascencio GTX Plus Pro   Engaging      56.0 0.4843         2654.71   92.9    A saudavel
+      T7N0RX05 Maureen Marcano GTX Plus Pro   Engaging      57.0 0.4838         2652.38   92.7    A saudavel
+      HN6TZPAF  Wilburn Farren GTX Plus Pro   Engaging      61.0 0.4802         2632.67   92.4    A saudavel
+      P5C842B5   Kami Bicknell GTX Plus Pro   Engaging      64.0 0.4776         2618.42   92.1    A saudavel
+      JJGRAQ2K Kary Hendrixson GTX Plus Pro   Engaging      69.0 0.4650         2549.00   90.1    A saudavel

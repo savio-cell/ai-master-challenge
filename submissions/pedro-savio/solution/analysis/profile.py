@@ -1,0 +1,15 @@
+import sys, pandas as pd
+d = sys.argv[1]
+p = pd.read_csv(f"{d}/sales_pipeline.csv", parse_dates=["engage_date","close_date"])
+a = pd.read_csv(f"{d}/accounts.csv"); pr = pd.read_csv(f"{d}/products.csv"); t = pd.read_csv(f"{d}/sales_teams.csv")
+print(p.dtypes, "\n"); print(p.isna().sum(), "\n")
+print(p.deal_stage.value_counts(), "\n")
+print("dup opp ids:", p.opportunity_id.duplicated().sum())
+print("engage range:", p.engage_date.min(), p.engage_date.max(), "| close range:", p.close_date.min(), p.close_date.max())
+print("\nprodutos pipeline:", sorted(p["product"].unique())); print("produtos catalogo:", sorted(pr["product"]))
+print("\nsales_agent fora de teams:", set(p.sales_agent)-set(t.sales_agent))
+print("accounts fora de accounts.csv:", set(p.account.dropna())-set(a.account), "| account nulo:", p.account.isna().sum())
+print("\nsetores:", a.sector.value_counts().to_dict()); print("office:", a.office_location.value_counts().to_dict())
+print("\nclose_value por stage:"); print(p.groupby("deal_stage").close_value.describe())
+print("\nstage x tem close_date:"); print(pd.crosstab(p.deal_stage, p.close_date.notna()))
+print("\nstage x tem engage_date:"); print(pd.crosstab(p.deal_stage, p.engage_date.notna()))
