@@ -43,7 +43,8 @@ Atalho: `./run.sh`.
 ### URLs
 | URL | O que é |
 |---|---|
-| http://127.0.0.1:8000 | painel |
+| http://127.0.0.1:8000 | painel (local) |
+| https://soothing-delight-production-11179f42.up.railway.app | demonstração online (Railway), os mesmos dados. O seletor de perfil não é segurança |
 | http://127.0.0.1:8000/docs | documentação interativa da API (Swagger), dá para testar `POST /score` ali |
 | http://127.0.0.1:8000/health | verificação de que o servidor está de pé |
 
