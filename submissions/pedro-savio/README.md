@@ -1,8 +1,8 @@
-# Submissão — Pedro Savio — Challenge 003 (Lead Scorer)
+# Submissão — Pedro Henrique Pires Savio — Challenge 003 (Lead Scorer)
 
 ## Sobre mim
 
-- **Nome:** Pedro Savio
+- **Nome:** Pedro Henrique Pires Savio
 - **LinkedIn:** https://www.linkedin.com/in/peagasavio/
 - **Challenge escolhido:** `build-003-lead-scorer` (Vendas / RevOps)
 
